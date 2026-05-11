@@ -1,0 +1,31 @@
+.content-views-tracker {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+	flex-wrap: wrap;
+	color: inherit;
+}
+
+.content-views-tracker__icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	line-height: 1;
+}
+
+.content-views-tracker__icon img {
+	display: block;
+	max-width: 1.25rem;
+	max-height: 1.25rem;
+	width: auto;
+	height: auto;
+}
+
+.content-views-tracker__label,
+.content-views-tracker__count {
+	line-height: 1.2;
+}
+
+.content-views-tracker__count {
+	font-weight: 700;
+}
